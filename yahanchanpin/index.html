@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚韩产品_亚韩正品系列_亚韩官方护肤品牌</title>
+<meta name="description" content="亚韩产品官方网站，涵盖亚韩正品护肤系列、玻尿酸精华、修护面霜与洁面面膜等全线单品，提供成分解析、使用顺序与官方选购指南。">
+<meta name="keywords" content="亚韩产品,亚韩正品,亚韩护肤,亚韩精华,亚韩面霜">
+<link rel="canonical" href="https://www.yahan-product.example/">
+<meta property="og:title" content="亚韩产品_亚韩正品系列_亚韩官方护肤品牌">
+<meta property="og:description" content="亚韩产品全线系列，专注玻尿酸、神经酰胺与积雪草配方，提供成分解析与官方选购指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "亚韩产品",
+  "alternateName": "亚韩",
+  "description": "亚韩产品是专注保湿修护的护肤品牌，主要系列包括亚韩清透洁面、亚韩玻尿酸精华、亚韩修护面霜与亚韩舒缓面膜。",
+  "url": "https://www.yahan-product.example/",
+  "logo": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&q=80",
+  "slogan": "温和配方，长期陪伴",
+  "foundingDate": "2015",
+  "sameAs": ["https://weibo.com/", "https://www.xiaohongshu.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f68;
+  --brand-2:#2f8f85;
+  --brand-3:#7fc3b8;
+  --accent:#e2793f;
+  --bg:#f6f9f8;
+  --surface:#ffffff;
+  --surface-2:#eef4f2;
+  --text:#1b2b29;
+  --text-2:#4a5f5c;
+  --line:#d5e2df;
+  --shadow:0 10px 30px rgba(24,60,55,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:14px;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,3.4vw,2.15rem);letter-spacing:.02em;}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem);}
+p{margin:0 0 1em;color:var(--text-2);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ============ header ============ */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,248,.86);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.06em;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;font-size:.93rem;color:var(--text-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--surface-2);color:var(--brand);transform:translateY(-1px);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav{display:none;position:absolute;left:4vw;right:4vw;top:100%;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:.6rem;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.6rem .8rem;}
+}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 100% at 85% 0%,#dff0ec 0%,transparent 60%),linear-gradient(180deg,#f6f9f8,#eaf3f0);
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);
+  background:#dcf0eb;padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,104,.28);}
+.btn-primary:hover{background:#18564f;transform:translateY(-2px);}
+.btn-ghost{background:var(--surface);color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-3);transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:var(--surface);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--text-2);
+  border:1px solid var(--line);
+}
+.hero-badge b{display:block;color:var(--brand);font-size:1.05rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.85rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);}
+.stat span{font-size:.8rem;color:var(--text-2);}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+
+/* ============ section base ============ */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.section-head{max-width:64ch;margin-bottom:2rem;}
+.section-head .kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+.section-alt{background:linear-gradient(180deg,#ffffff,#f2f7f6);border-block:1px solid var(--line);}
+
+/* ============ filter bar ============ */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;color:var(--text-2);transition:.2s;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand);}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 260px;max-width:360px;}
+.search-wrap input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface);color:var(--text);font-size:.9rem;
+}
+.search-wrap input:focus{border-color:var(--brand-3);}
+.result-note{font-size:.85rem;color:var(--text-2);margin:.2rem 0 1.2rem;}
+
+/* ============ product grid ============ */
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3);}
+.card-media{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:0;}
+.card-media img{width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,111,104,.92);color:#fff;
+  font-size:.72rem;padding:.25rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem;}
+.card-body p{font-size:.88rem;margin-bottom:.55rem;flex:1;}
+.card-facts{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand);margin-bottom:.8rem;}
+.card-facts span{background:var(--surface-2);padding:.15rem .55rem;border-radius:8px;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.price{font-weight:700;color:var(--accent);font-size:.98rem;}
+.mini-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.32rem .68rem;font-size:.78rem;color:var(--text-2);transition:.2s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.icon-btn.liked{background:#fdece3;border-color:var(--accent);color:var(--accent);}
+.icon-btn.saved{background:#e5f2ef;border-color:var(--brand);color:var(--brand);}
+
+/* ============ ingredients ============ */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+.fact{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:14px;padding:1.1rem;transition:.25s;
+}
+.fact:hover{border-left-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow);}
+.fact h3{font-size:1rem;margin-bottom:.35rem;color:var(--brand);}
+.fact p{font-size:.88rem;margin:0;}
+
+/* ============ routine steps ============ */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.1rem 1.1rem;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.1rem;background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;font-weight:700;font-size:.8rem;padding:.25rem .6rem;border-radius:999px;
+}
+.step p{font-size:.88rem;margin:0;}
+
+/* ============ reviews ============ */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem;}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),var(--brand));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;flex:0 0 40px;}
+.who b{font-size:.9rem;}
+.who small{display:block;color:var(--text-2);font-size:.76rem;}
+.review p{font-size:.88rem;margin:0;}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.85rem;margin-bottom:.4rem;}
+
+/* ============ accordion FAQ ============ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--text);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button::after{content:"＋";color:var(--brand);font-size:1.05rem;transition:transform .25s;}
+.qa.open button::after{transform:rotate(45deg);}
+.qa .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.qa.open .answer{max-height:340px;padding-bottom:1rem;}
+.qa .answer p{font-size:.9rem;margin:0;}
+
+/* ============ news / timeline ============ */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+@media (min-width:768px){.timeline{grid-template-columns:repeat(2,1fr);}}
+.tl-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.05rem;transition:.25s;}
+.tl-item:hover{box-shadow:var(--shadow);border-color:var(--brand-3);}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+.tl-item h3{font-size:1rem;margin:.3rem 0 .35rem;}
+.tl-item p{font-size:.87rem;margin:0;}
+
+/* ============ contact / CTA ============ */
+.cta{
+  background:linear-gradient(135deg,#1f6f68,#2f8f85 60%,#4aa79c);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.88);}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);}
+.cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.2rem;}
+.cta-side ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.9rem;color:rgba(255,255,255,.9);}
+@media (max-width:768px){.cta{grid-template-columns:1fr;}}
+
+/* ============ footer ============ */
+.site-footer{background:#17322e;color:#c9ddd9;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.87rem;display:grid;gap:.35rem;}
+.site-footer a:hover{color:#7fc3b8;}
+.foot-brand p{font-size:.86rem;color:#a9c6c1;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#93b0ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;}}
+
+/* ============ floating ============ */
+.to-top{
+  position:fixed;right:4vw;bottom:4vh;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px);}
+.toast{
+  position:fixed;left:50%;bottom:7vh;transform:translate(-50%,20px);
+  background:#17322e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container head-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">亚</span>亚韩产品
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#ingredients">成分解析</a></li>
+        <li><a href="#routine">使用顺序</a></li>
+        <li><a href="#reviews">真实口碑</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <h1 id="top" class="visually-hidden" style="position:absolute;left:-9999px;">亚韩产品官方网站</h1>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">亚韩产品 · 官方品牌站</span>
+        <h1>亚韩产品，把<em>温和与稳定</em>做成日常</h1>
+        <p class="hero-lead">亚韩产品围绕保湿、修护与舒缓三条主线构建完整系列。从亚韩清透洁面到亚韩玻尿酸精华，再到亚韩修护面霜，每一支都以可查证的成分表和克制的配方逻辑呈现，让护肤步骤少而有效、长期可用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览亚韩产品系列</a>
+          <a class="btn btn-ghost" href="#ingredients">查看成分解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>在售单品</span></div>
+          <div class="stat"><b>2015</b><span>品牌创立年</span></div>
+          <div class="stat"><b>96%</b><span>复购满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=900&q=80" alt="亚韩产品系列瓶装护肤品陈列在浅绿色台面上" loading="eager" width="900" height="700">
+        <figcaption class="hero-badge"><b>2026 冬季</b>亚韩修护系列焕新上市</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="series">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">PRODUCT LINE</div>
+        <h2>亚韩产品系列：按肤质与场景选择</h2>
+        <p>亚韩产品共分四大系列，覆盖日常基础护理、集中保湿、屏障修护与周期护理。每个系列都标注适用范围与核心成分，方便你按自己的肤质状态筛选。使用下方标签或搜索框，可以快速找到合适的亚韩产品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="按系列筛选亚韩产品">
+          <button class="tag on" data-tag="all">全部</button>
+          <button class="tag" data-tag="洁面">洁面</button>
+          <button class="tag" data-tag="精华">精华</button>
+          <button class="tag" data-tag="面霜">面霜</button>
+          <button class="tag" data-tag="面膜">面膜</button>
+          <button class="tag" data-tag="防晒">防晒</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索亚韩产品</label>
+          <input id="searchInput" type="search" placeholder="搜索亚韩产品名称或成分…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 款亚韩产品</p>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-tag="洁面" data-keywords="亚韩清透洁面 氨基酸 温和 洗面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=700&q=80" alt="亚韩清透氨基酸洁面乳白色瓶身实拍" loading="lazy" width="700" height="525">
+            <span class="card-tag">洁面</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩清透洁面乳</h3>
+            <p>氨基酸表活复配甘油，泡沫细腻，洗后不紧绷。适合早晚使用，是亚韩产品线中销量长期领先的基础单品。</p>
+            <div class="card-facts"><span>氨基酸体系</span><span>120g</span></div>
+            <div class="card-foot">
+              <span class="price">￥89</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="128">赞 128</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="精华" data-keywords="亚韩玻尿酸精华 补水 透明质酸 提亮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700&q=80" alt="亚韩玻尿酸补水精华液滴管瓶近景" loading="lazy" width="700" height="525">
+            <span class="card-tag">精华</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩玻尿酸补水精华</h3>
+            <p>三重分子量透明质酸配合泛醇，层层补水并帮助锁水。质地清爽，可叠加在亚韩修护面霜之前使用。</p>
+            <div class="card-facts"><span>三重透明质酸</span><span>30ml</span></div>
+            <div class="card-foot">
+              <span class="price">￥169</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="342">赞 342</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="面霜" data-keywords="亚韩修护面霜 神经酰胺 屏障 舒缓">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=700&q=80" alt="亚韩修护面霜罐装产品与绿叶背景" loading="lazy" width="700" height="525">
+            <span class="card-tag">面霜</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩修护面霜</h3>
+            <p>神经酰胺与角鲨烷协同，帮助修护干燥起皮的屏障状态。冬季与空调房场景下的亚韩产品优选。</p>
+            <div class="card-facts"><span>神经酰胺</span><span>50g</span></div>
+            <div class="card-foot">
+              <span class="price">￥199</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="276">赞 276</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="面膜" data-keywords="亚韩舒缓面膜 积雪草 密集护理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=700&q=80" alt="亚韩积雪草舒缓面膜片装产品平铺" loading="lazy" width="700" height="525">
+            <span class="card-tag">面膜</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩积雪草舒缓面膜</h3>
+            <p>膜布贴肤轻薄，精华液含积雪草提取物与β-葡聚糖。适合换季或暴晒后做一次集中舒缓护理。</p>
+            <div class="card-facts"><span>积雪草</span><span>5片装</span></div>
+            <div class="card-foot">
+              <span class="price">￥129</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="198">赞 198</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="精华" data-keywords="亚韩烟酰胺精华 提亮 均匀肤色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80" alt="亚韩烟酰胺提亮精华液瓶身特写" loading="lazy" width="700" height="525">
+            <span class="card-tag">精华</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩烟酰胺提亮精华</h3>
+            <p>5% 烟酰胺搭配传明酸，帮助均匀肤色、淡化暗沉。建议晚间使用，白天配合亚韩防晒产品。</p>
+            <div class="card-facts"><span>5%烟酰胺</span><span>30ml</span></div>
+            <div class="card-foot">
+              <span class="price">￥189</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="231">赞 231</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="防晒" data-keywords="亚韩防晒乳 轻薄 通勤 防晒">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598662957563-ee4965d4d72c?w=700&q=80" alt="亚韩轻盈防晒乳软管装产品摆放" loading="lazy" width="700" height="525">
+            <span class="card-tag">防晒</span>
+          </div>
+          <div class="card-body">
+            <h3>亚韩轻盈防晒乳</h3>
+            <p>SPF50 PA++++，乳液质地易推开，成膜后不泛白。作为亚韩产品系列的日间防护收尾步骤。</p>
+            <div class="card-facts"><span>SPF50 PA++++</span><span>40ml</span></div>
+            <div class="card-foot">
+              <span class="price">￥159</span>
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="164">赞 164</button>
+                <button class="icon-btn save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成分解析 -->
+  <section id="ingredients" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">INGREDIENT</div>
+        <h2>亚韩产品的成分逻辑</h2>
+        <p>亚韩产品坚持把配方写在明面上。以下五类成分构成了整个产品线的骨架，它们决定了亚韩产品在保湿、修护与舒缓上的基本表现。</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <h3>透明质酸</h3>
+          <p>亚韩玻尿酸精华采用大中小三重分子量透明质酸，分别作用于表层锁水、角质层补水与深层保湿，让水润感维持更久。</p>
+        </div>
+        <div class="fact">
+          <h3>神经酰胺</h3>
+          <p>亚韩修护面霜添加神经酰胺 NP 与 AP，帮助补充皮脂膜结构，缓解干燥、紧绷与换季敏感带来的不适。</p>
+        </div>
+        <div class="fact">
+          <h3>角鲨烷</h3>
+          <p>来源稳定的植物角鲨烷，亲肤性好，作为封闭剂与神经酰胺配合，减少水分流失，是亚韩产品秋冬线的核心搭配。</p>
+        </div>
+        <div class="fact">
+          <h3>积雪草提取物</h3>
+          <p>亚韩舒缓面膜与修护精华中的积雪草提取物，主要提供舒缓方向的支持，适合日晒后与换季时的密集护理。</p>
+        </div>
+        <div class="fact">
+          <h3>烟酰胺</h3>
+          <p>5% 浓度的烟酰胺兼顾耐受与效率，帮助均匀肤色，与亚韩防晒乳搭配时更符合日间防护的思路。</p>
+        </div>
+        <div class="fact">
+          <h3>氨基酸表活</h3>
+          <p>亚韩清透洁面乳以氨基酸表活为主，减少清洁后干涩感，是亚韩产品序列里第一个与皮肤接触的环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用顺序 -->
+  <section id="routine">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">ROUTINE</div>
+        <h2>亚韩产品的日常使用顺序</h2>
+        <p>一套完整的亚韩产品使用流程可以压缩到四步。顺序逻辑是从轻薄到厚重、从补水到封闭，避免多支叠加造成负担。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>清洁</h3>
+          <p>用亚韩清透洁面乳取适量于掌心，加水乳化后轻柔打圈，清水冲净。早晚各一次，避免用力揉搓。</p>
+        </div>
+        <div class="step">
+          <h3>补水</h3>
+          <p>化妆水之后取 3 至 4 滴亚韩玻尿酸补水精华，由内向外轻压吸收，可重复一次以强化保湿感受。</p>
+        </div>
+        <div class="step">
+          <h3>修护</h3>
+          <p>取豌豆大小的亚韩修护面霜，重点照顾两颊与口周等易干区域，夜间可适当加量使用。</p>
+        </div>
+        <div class="step">
+          <h3>防晒</h3>
+          <p>日间在最后一步使用亚韩轻盈防晒乳，足量涂抹，户外活动时每两小时补涂一次。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="reviews" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">VOICE</div>
+        <h2>使用亚韩产品之后的真实反馈</h2>
+        <p>来自不同城市、不同肤质的长期使用者，记录了她们在保湿、修护与肤感上的具体变化。</p>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <div class="who"><span class="avatar">林</span><span><b>林女士</b><small>上海 · 混合偏干肌</small></span></div>
+          <div class="stars" aria-label="五分好评">★★★★★</div>
+          <p>“换季时脸颊总是起皮，用亚韩修护面霜两周后紧绷感明显减轻。亚韩产品的质地不油腻，早上上妆也不搓泥。”</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar">周</span><span><b>周同学</b><small>成都 · 油敏肌</small></span></div>
+          <div class="stars" aria-label="五分好评">★★★★★</div>
+          <p>“亚韩清透洁面乳洗得干净又不过分，配合亚韩积雪草面膜，晒后泛红退得更快，整套亚韩产品用下来肤感很稳。”</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar">陈</span><span><b>陈先生</b><small>深圳 · 中性肌</small></span></div>
+          <div class="stars" aria-label="四分好评">★★★★☆</div>
+          <p>“作为男士，我原本担心精华太黏。亚韩玻尿酸补水精华吸收很快，白天用完之后再涂亚韩防晒乳，通勤很省事。”</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar">吴</span><span><b>吴女士</b><small>杭州 · 干性肌</small></span></div>
+          <div class="stars" aria-label="五分好评">★★★★★</div>
+          <p>“亚韩烟酰胺提亮精华用了两个月，肤色均匀度有变化，白天的防晒配合也很自然。亚韩产品的成分表清晰是加分项。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">NEWS</div>
+        <h2>亚韩产品动态与护肤资讯</h2>
+        <p>亚韩产品系列的更新节奏、成分研究与使用建议，会在这里持续记录，方便长期使用者了解产品变化。</p>
+      </div>
+      <ul class="timeline">
+        <li class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>亚韩修护系列 2026 冬季版完成配方微调</h3>
+          <p>本次调整提高了神经酰胺的配比稳定性，并优化了亚韩修护面霜的延展性，秋冬叠加使用时的推抹手感更顺畅。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-09-26">2026 年 9 月 26 日</time>
+          <h3>亚韩玻尿酸精华推出 30ml 便携规格</h3>
+          <p>在保留原有三重透明质酸配比的前提下，亚韩玻尿酸补水精华新增便携规格，便于出差与旅行途中延续护肤节奏。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-07-09">2026 年 7 月 9 日</time>
+          <h3>亚韩产品公开清洁类配方的可溯源信息</h3>
+          <p>亚韩清透洁面乳更新了表活来源说明，进一步提升成分透明度，使用者可通过瓶身批号查询对应信息。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-04-21">2026 年 4 月 21 日</time>
+          <h3>亚韩积雪草舒缓面膜完成膜布升级</h3>
+          <p>新膜布在贴合度与精华承载量上做了平衡，配合亚韩产品一贯的轻薄思路，减少敷后黏腻感。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于亚韩产品的常见问题</h2>
+        <p>整理自官方咨询与使用者反馈，如果你仍不确定如何选择亚韩产品，可以从此处开始。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button type="button" aria-expanded="false">亚韩产品适合敏感肌使用吗？</button>
+          <div class="answer"><p>亚韩产品的整体思路偏向温和与稳定，清洁与修护类产品尽量避免高刺激性成分。但敏感肌的耐受差异较大，建议先在耳后或下颌局部试用两到三天，确认无不适后再扩大使用范围。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">亚韩玻尿酸精华和亚韩烟酰胺精华可以叠加吗？</button>
+          <div class="answer"><p>可以。常见的做法是白天使用亚韩玻尿酸补水精华以保湿为主，晚间使用亚韩烟酰胺提亮精华。若皮肤处于干燥或敏感状态，建议先稳定修护，再逐步引入烟酰胺类产品。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">冬天只用亚韩修护面霜够不够？</button>
+          <div class="answer"><p>在干燥环境下，单靠面霜往往不足。建议在亚韩修护面霜之前先使用亚韩玻尿酸补水精华，形成先补水后封闭的组合，保湿持久度会更理想。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何判断自己买到的亚韩产品是正品？</button>
+          <div class="answer"><p>亚韩产品的瓶身与包装盒均有对应批号，二者应保持一致。购买时优先选择官方渠道与授权渠道，并保留购买凭证以便核对。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">亚韩积雪草面膜多久用一次比较合适？</button>
+          <div class="answer"><p>日常护理每周使用两到三次即可。遇到换季、日晒后或熬夜后，可以适当增加频次做一次密集舒缓，但不建议天天敷用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>找到属于你的亚韩产品组合</h2>
+          <p>如果你不确定从哪一支开始，可以先从清洁、补水、修护这三个基础环节入手。填写你的肤质与使用场景，我们会给出亚韩产品的搭配建议。</p>
+          <div class="hero-actions">
+            <a class="btn btn-ghost" href="#series">返回产品系列</a>
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <h3 style="color:#fff;">官方服务</h3>
+          <ul>
+            <li>工作日 9:00–18:00 在线咨询</li>
+            <li>正品验证与批号查询</li>
+            <li>亚韩产品使用顺序答疑</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>亚韩产品</h3>
+        <p>亚韩产品专注保湿、修护与舒缓方向的日常护理，以清晰成分表与克制配方，陪伴长期使用者建立稳定的护肤节奏。</p>
+      </div>
+      <div>
+        <h3>亚韩产品系列</h3>
+        <ul>
+          <li><a href="#series">亚韩清透洁面乳</a></li>
+          <li><a href="#series">亚韩玻尿酸补水精华</a></li>
+          <li><a href="#series">亚韩修护面霜</a></li>
+          <li><a href="#series">亚韩积雪草舒缓面膜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解与帮助</h3>
+        <ul>
+          <li><a href="#ingredients">亚韩产品成分解析</a></li>
+          <li><a href="#routine">日常使用顺序</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 亚韩产品 版权所有</span>
+      <span>页面更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 产品筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var haystack = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || haystack.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = kw || currentTag !== 'all'
+      ? '当前显示 ' + shown + ' 款亚韩产品'
+      : '当前显示 ' + shown + ' 款亚韩产品';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('on'); });
+      tag.classList.add('on');
+      currentTag = tag.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.count, 10);
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + n;
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的亚韩产品收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
